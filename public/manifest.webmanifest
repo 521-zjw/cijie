@@ -1,0 +1,10 @@
+{
+  "name": "词阶",
+  "short_name": "词阶",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f7f1e8",
+  "theme_color": "#8e3b32",
+  "lang": "zh-CN",
+  "icons": [{ "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

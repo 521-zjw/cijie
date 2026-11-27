@@ -1,0 +1,43 @@
+{
+  "name": "词阶",
+  "unique": 14043,
+  "chunks": 41,
+  "built": "2026-11-27",
+  "stageCounts": {
+    "1": {
+      "queue": 3702,
+      "primary": 3658,
+      "listen": 381
+    },
+    "2": {
+      "queue": 676,
+      "primary": 331,
+      "listen": 124
+    },
+    "3": {
+      "queue": 2757,
+      "primary": 2658,
+      "listen": 114
+    },
+    "4": {
+      "queue": 3813,
+      "primary": 582,
+      "listen": 93
+    },
+    "5": {
+      "queue": 6861,
+      "primary": 6814,
+      "listen": 96
+    }
+  },
+  "ipaDict": 13601,
+  "ecdictPhonetic": 402,
+  "withSynonyms": 8261,
+  "withAntonyms": 1365,
+  "listeningTagged": 808,
+  "listeningMissing": [
+    "surname"
+  ],
+  "listeningMissingCount": 1,
+  "awl": 570
+}

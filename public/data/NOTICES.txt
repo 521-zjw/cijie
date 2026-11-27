@@ -1,0 +1,27 @@
+词阶数据说明
+============
+
+中文释义、词频、考试标签、词形变化来自 ECDICT（MIT License）。
+Copyright (c) Linwei / skywind3000. https://github.com/skywind3000/ECDICT
+
+英式 / 美式国际音标来自 ipa-dict（MIT License），能对上的词才显示为国际音标。
+Copyright (c) 2016 dohliam. https://github.com/open-dict-data/ipa-dict
+对不上 ipa-dict 时，若 ECDICT 有音标，则标明「词典音标」，不把它叫作严格国际音标。
+
+同义词和反义词来自 Princeton WordNet 3.0。
+WordNet 3.0 Copyright 2006 by Princeton University.
+WordNet 的许可要求保留其版权声明与免责声明。本站不使用 Princeton 之名做宣传。
+许可全文见 https://wordnet.princeton.edu/license-and-commercial-use
+
+学术词表（AWL）词头采用 Averil Coxhead 公布的 570 个 word family headwords。
+Coxhead, A. (2000). A new academic word list. TESOL Quarterly, 34(2), 213–238.
+https://www.wgtn.ac.nz/lals/resources/academicwordlist
+
+阶段一高中核心来自 ECDICT 的 gk（高考）与 zk（中考）标签，不是任何教辅的扫描词表。
+阶段三用 ECDICT 的 ielts 标签中、尚未进入前两阶段的词，作为商业「538」词表的公开替代，并非那本词书的原文。
+阶段四用 ECDICT 的 cet4 标签，作为四级水平的公开替代，不收录任何四级教材或真题原文。
+阶段五收录尚未进入前四阶段的 cet6 / ky / toefl / gre 等公开标签词。
+不收录王陆语料库，不收录剑桥雅思真题句子。
+
+例句、象形记忆和听力提示均为本项目原创，只供理解词义。
+词根词缀没有可靠的开放词源条目时写「暂无」，不编造词源。
